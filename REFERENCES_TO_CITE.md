@@ -1,0 +1,14 @@
+# Related papers to cite (CHECK full bibliographic details before citing)
+- Khan & Hussain, ECG Images dataset of Cardiac Patients, Mendeley Data v2, DOI 10.17632/gwbz3fsgp8.2; data paper: Data in Brief 34:106762 (2021)  [required]
+- Ulianova, Cardiovascular Disease dataset, Kaggle (cardio_train.csv)  [required]
+- Pathak et al., Shortcut Learning in CNN-based ECG Image Classification  (layout/metadata shortcuts on the same ECG dataset)
+- CNN Based Detection of CVD from ECG Images, arXiv 2408.16800
+- Mitra & Morshed, 12-Lead ECG Images with Deep Learning
+- X-Beat, arXiv 2609.22631
+- ECG leakage under AAMI EC57, arXiv 2206.14200
+- Ramesh et al., arXiv 2507.21898 (ML comparison on the same tabular dataset)
+- Hegselmann et al., TabLLM, AISTATS 2023
+- Hollmann et al., TabPFN, Nature 2025
+- Liu et al., PULSE, arXiv 2410.19008
+- He et al., ResNet, CVPR 2016; Huang et al., DenseNet, CVPR 2017; Deng et al., ImageNet, CVPR 2009
+- DeLong et al., 1988; Platt, 1999; Youden, 1950
